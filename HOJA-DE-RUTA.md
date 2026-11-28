@@ -130,3 +130,7 @@ Evidencia: [research/EXP-012-panel-caidas.md](research/EXP-012-panel-caidas.md).
 ### Actualización 2026-11-27 (EXP-012, resultados)
 
 Evidencia: [research/EXP-012-resultados.md](research/EXP-012-resultados.md). Para caídas por protesta o rebelión (28 eventos en 1990–2014) el modelo ordena el riesgo (AUC 0,762) pero no supera a la tasa histórica ni a las caídas previas en Brier. Falla en la Primavera Árabe y en las revoluciones de colores. Irán 1979, caso prioritario, aparece en el puesto 8 de 130, pero dentro de muestra.
+
+### Actualización 2026-11-28 (licencias)
+
+Evidencia: [research/LICENCIAS-FUENTES.md](research/LICENCIAS-FUENTES.md). Licencias verificadas en origen: Maddison 2023 (CC BY 4.0) y Polity5 (copyright del CSP, **redistribución prohibida sin permiso escrito**). Siguen no verificadas, por sitios bloqueados: V-Dem, Banco Mundial, Archigos y Powell & Thyne. Se detectó que `data/exp003_panel.csv`, `data/exp005_panel.csv` y `data/EXP-002-K-political-panel-1980-1990.csv` publican valores de polity2: decisión pendiente del usuario (no se borró nada).
