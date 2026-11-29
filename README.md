@@ -33,7 +33,8 @@ T discrimina (AUC 0,74) pero sobreestima: los golpes cayeron de 6,4 % a 2,3 % de
 git clone https://github.com/svampa-alt/PsicohistoriaClaude.git
 cd PsicohistoriaClaude
 python -m unittest discover -s tests     # solo biblioteca estándar, Python 3.9+
-python src/exp003_model.py               # reproduce la tabla y regenera docs/index.html
+python src/exp003_model.py               # reproduce EXP-003 (demo original en docs/exp003.html)
+python src/demo_build.py                 # regenera la demo actual (docs/index.html)
 ```
 
 El panel ya está en `data/exp003_panel.csv`. Para reconstruirlo desde las fuentes (requiere `pyreadr`), ver [el informe](research/EXP-003-golpes-indice-T.md#9-cómo-reproducirlo).
@@ -132,3 +133,4 @@ Los avances futuros deben conservar un historial auditable y evitar duplicar exp
 - EXP-012 (2026-11-26, en curso): [nueva familia de eventos](research/EXP-012-panel-caidas.md) — caídas de gobernantes por protesta popular o rebelión (Archigos): 47 episodios individuales en el panel, entre ellos Irán 1979, Filipinas 1986 y Rumania 1989. Prueba [preregistrada](research/EXP-012-preregistro.md) y [**ejecutada**](research/EXP-012-resultados.md): el modelo ordena el riesgo fuera de muestra (AUC 0,762, R3) pero no mejora el Brier (R1 y R2 no cumplidas) y **no vio la Primavera Árabe** (Egipto 2011 en el puesto 107 de 158).
 - Licencias (2026-11-28): [inventario](research/LICENCIAS-FUENTES.md). Maddison 2023 es CC BY 4.0; Polity5 prohíbe redistribuir sin permiso, y algunos paneles de EXP-003 y EXP-005 publican valores de polity2: **pendiente de decisión**.
 - EXP-013 (2026-11-29): [modelo congelado](research/EXP-013-modelo-congelado.md) para una prueba prospectiva limpia, sin pronósticos: E, P, I, PIB, golpes previos, poder militar y movilización, con recalibración rápida del nivel. Desempeño histórico (**exploratorio**): Brier 0,01854 y AUC 0,850 en 1990–2025. Se evaluará con 2026 cuando se publiquen los datos.
+- Demo (2026-11-29): [«El Radiante»](https://svampa-alt.github.io/PsicohistoriaClaude/) actualizada al modelo actual (MXm_c, V-Dem) con evaluación histórica 1990–2025 y una bitácora de EXP-003 a EXP-013. La demo original de EXP-003 sigue en `docs/exp003.html`. Sin pronósticos a futuro.

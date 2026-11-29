@@ -358,7 +358,7 @@ def main():
     parser.add_argument("--results", type=Path, default=ROOT / "research" / "EXP-003-results.json")
     parser.add_argument("--demo", type=Path, default=ROOT / "docs" / "exp003_demo.json")
     parser.add_argument("--template", type=Path, default=ROOT / "docs" / "_plantilla.html")
-    parser.add_argument("--page", type=Path, default=ROOT / "docs" / "index.html")
+    parser.add_argument("--page", type=Path, default=ROOT / "docs" / "exp003.html")
     args = parser.parse_args()
 
     rows = read_exp003_panel(args.panel)

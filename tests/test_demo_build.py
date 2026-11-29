@@ -1,0 +1,36 @@
+"""Pruebas sinteticas del generador de la demo."""
+import random
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import demo_build as d  # noqa: E402
+from test_exp003 import synthetic_panel  # noqa: E402
+
+
+class Demo(unittest.TestCase):
+    def test_build_and_render(self):
+        rng = random.Random(2)
+        rows = synthetic_panel(years=range(1970, 2026))
+        for r in rows:
+            r["mil_lag"], r["mob_lag"] = rng.random(), rng.random()
+        demo = d.build(rows, reps=10)
+        self.assertEqual(list(demo["modelos"]), list(d.ORDER))
+        self.assertEqual(demo["modelos"]["MXm_r5"]["tipo"], "exploratorio")
+        one = next(iter(demo["countries"].values()))
+        self.assertEqual(len(one["years"]), len(one["MX"]))
+        html = d.render("<script>const D = " + d.PLACEHOLDER + ";</script>", {"x": "</script>"})
+        self.assertNotIn(d.PLACEHOLDER, html)
+        with self.assertRaises(ValueError):
+            d.render("<html></html>", {})
+
+    def test_template_has_placeholder(self):
+        tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
+        self.assertIn(d.PLACEHOLDER, tpl)
+
+
+if __name__ == "__main__":
+    unittest.main()
