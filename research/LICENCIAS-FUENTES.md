@@ -27,3 +27,7 @@ Según el texto del CSP, publicar esas columnas para todos los países-año podr
 1. **Recomendada:** quitar las columnas de Polity (y las derivadas I y T) de los CSV públicos y dejar el script que las reconstruye localmente desde las fuentes originales, como se hace con Maddison. Los resultados publicados no cambian. El historial de git conserva las versiones viejas; borrarlas del historial requeriría reescribirlo.
 2. Pedir permiso escrito al Center for Systemic Peace.
 3. Dejarlo como está, asumiendo el riesgo.
+
+## Seguimiento
+
+- **2026-11-29:** el usuario eligió la opción 2 y envió el pedido de permiso escrito a contact@systemicpeace.org, la dirección de la página de contacto del CSP. Mientras la respuesta esté pendiente, los archivos quedan como están y no se agregan valores nuevos de Polity a archivos públicos. La corrida diaria revisa si llegó respuesta y la informa; no actúa sola.
