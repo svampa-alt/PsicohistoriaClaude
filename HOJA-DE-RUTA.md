@@ -134,3 +134,7 @@ Evidencia: [research/EXP-012-resultados.md](research/EXP-012-resultados.md). Par
 ### Actualización 2026-11-28 (licencias)
 
 Evidencia: [research/LICENCIAS-FUENTES.md](research/LICENCIAS-FUENTES.md). Licencias verificadas en origen: Maddison 2023 (CC BY 4.0) y Polity5 (copyright del CSP, **redistribución prohibida sin permiso escrito**). Siguen no verificadas, por sitios bloqueados: V-Dem, Banco Mundial, Archigos y Powell & Thyne. Se detectó que `data/exp003_panel.csv`, `data/exp005_panel.csv` y `data/EXP-002-K-political-panel-1980-1990.csv` publican valores de polity2: decisión pendiente del usuario (no se borró nada).
+
+### Actualización 2026-11-29 (EXP-013, modelo congelado)
+
+Evidencia: [research/EXP-013-modelo-congelado.md](research/EXP-013-modelo-congelado.md). Se congeló, con hash del código, la especificación que se evaluará prospectivamente con datos de 2026 en adelante: la primera prueba sin ventanas ya vistas. No se generaron pronósticos. El desempeño histórico de esa combinación es exploratorio.
