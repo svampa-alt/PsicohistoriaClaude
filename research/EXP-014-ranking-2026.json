@@ -1,0 +1,27 @@
+{
+  "experimento": "EXP-014",
+  "fecha": "2026-11-30",
+  "anio_objetivo": 2026,
+  "naturaleza": "juego estadistico: ranking de riesgo relativo, no prediccion",
+  "modelo": "EXP-013 MXm_r5 congelado",
+  "sha256_modelo_congelado": "90c8aae09e9a94092b595c08aac111745c17562eca99f6c4f2a49f3b926e164b",
+  "sha256_ranking_csv": "0e042f906d91a401252700ac750895ff21a17c30efb92d7d28389426df4a97b4",
+  "sha256_fuentes": {
+    "wb_2020_2025": "8bee1c46bd0ec4fe62a5d5e4d96efa5d12ad2adfbba78a46956f61682f4f34d9",
+    "panel_entrenamiento": "a36685a6fa11ae6ec3e6bfe71e120b8bbbfe74dce94130407b49450c96d991bf"
+  },
+  "entrenamiento": {
+    "filas": 9240,
+    "anios": [
+      1960,
+      2025
+    ]
+  },
+  "desplazamiento_recalibracion": -0.34993677221229536,
+  "paises_rankeados": 148,
+  "p_media": 0.022039455249615446,
+  "cuantiles_P_entrenamiento": [
+    -2.351,
+    2.2367999999999997
+  ]
+}

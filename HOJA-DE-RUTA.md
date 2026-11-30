@@ -138,3 +138,7 @@ Evidencia: [research/LICENCIAS-FUENTES.md](research/LICENCIAS-FUENTES.md). Licen
 ### Actualización 2026-11-29 (EXP-013, modelo congelado)
 
 Evidencia: [research/EXP-013-modelo-congelado.md](research/EXP-013-modelo-congelado.md). Se congeló, con hash del código, la especificación que se evaluará prospectivamente con datos de 2026 en adelante: la primera prueba sin ventanas ya vistas. No se generaron pronósticos. El desempeño histórico de esa combinación es exploratorio.
+
+### Actualización 2026-11-30 (EXP-014, primer ensayo prospectivo)
+
+Evidencia: [research/EXP-014-ranking-2026.md](research/EXP-014-ranking-2026.md). Con aprobación expresa del usuario (2026-11-30), y cumplida la condición del 2026-11-12, se publicó un ranking de riesgo de golpe para 2026 con el modelo congelado de EXP-013, presentado como juego estadístico. Implementado y publicado; evaluación pendiente de los datos de 2026. Próximo paso aprobado: modelo con rezago de dos años para ensayar 2027.
