@@ -142,3 +142,7 @@ Evidencia: [research/EXP-013-modelo-congelado.md](research/EXP-013-modelo-congel
 ### Actualización 2026-11-30 (EXP-014, primer ensayo prospectivo)
 
 Evidencia: [research/EXP-014-ranking-2026.md](research/EXP-014-ranking-2026.md). Con aprobación expresa del usuario (2026-11-30), y cumplida la condición del 2026-11-12, se publicó un ranking de riesgo de golpe para 2026 con el modelo congelado de EXP-013, presentado como juego estadístico. Implementado y publicado; evaluación pendiente de los datos de 2026. Próximo paso aprobado: modelo con rezago de dos años para ensayar 2027.
+
+### Actualización 2026-12-01 (EXP-015)
+
+Evidencia: [research/EXP-015-resultados.md](research/EXP-015-resultados.md). El modelo con explicativas de t−2 supera a B0 y a los golpes previos con el mismo horizonte, con IC que excluye 0 (L1 y L2 cumplidas). Según la regla preregistrada, el próximo paso es congelarlo (EXP-016) y publicar un ranking de riesgo para 2027 como juego estadístico.
