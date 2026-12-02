@@ -1,0 +1,149 @@
+puesto,pais,p_relativa
+1,Madagascar,0.215523
+2,Niger,0.201153
+3,Guinea-Bissau,0.200295
+4,Sudan-North,0.181539
+5,Mali,0.171890
+6,Guinea,0.156570
+7,Burkina Faso,0.131975
+8,Myanmar (Burma),0.095343
+9,Chad,0.090778
+10,Liberia,0.084278
+11,Central African Republic,0.065808
+12,Benin,0.061439
+13,Congo Kinshasa,0.053693
+14,Malawi,0.050789
+15,Zimbabwe,0.048657
+16,Comoros,0.045284
+17,Mozambique,0.044300
+18,Burundi,0.044026
+19,Sierra Leone,0.043130
+20,Cameroon,0.042858
+21,Togo,0.040926
+22,Bolivia,0.040851
+23,Cote D'Ivoire,0.036418
+24,Bangladesh,0.035369
+25,Uganda,0.033784
+26,Ethiopia,0.033332
+27,Honduras,0.032624
+28,Gabon,0.028361
+29,Nigeria,0.027190
+30,Venezuela,0.027169
+31,Kenya,0.027067
+32,Rwanda,0.025794
+33,Haiti,0.025288
+34,Congo Brazzaville,0.025286
+35,Pakistan,0.025065
+36,Djibouti,0.025049
+37,Zambia,0.023894
+38,Indonesia,0.023140
+39,Angola,0.022772
+40,Mauritania,0.022376
+41,Cambodia,0.020288
+42,Senegal,0.020273
+43,India,0.019819
+44,Philippines,0.019330
+45,Ecuador,0.019280
+46,Moldova,0.018665
+47,Lesotho,0.018159
+48,Gambia,0.017648
+49,Thailand,0.016620
+50,Tanzania,0.016386
+51,Nepal,0.016369
+52,Guatemala,0.016271
+53,Namibia,0.016089
+54,Ukraine,0.015910
+55,Tunisia,0.015607
+56,El Salvador,0.015163
+57,Colombia,0.014987
+58,Ghana,0.014939
+59,Peru,0.014892
+60,Libya,0.014723
+61,Botswana,0.014435
+62,Mexico,0.014426
+63,Egypt,0.014150
+64,Iraq,0.014046
+65,Turkey,0.013913
+66,Armenia,0.013669
+67,Brazil,0.013213
+68,Georgia,0.012870
+69,Bosnia,0.012658
+70,Swaziland,0.011970
+71,Morocco,0.011479
+72,Macedonia,0.011220
+73,Hungary,0.011120
+74,Argentina,0.011058
+75,Nicaragua,0.011028
+76,Malaysia,0.010279
+77,Bulgaria,0.009935
+78,Belarus,0.009789
+79,Serbia,0.009735
+80,Romania,0.009361
+81,Paraguay,0.009338
+82,Jordan,0.009108
+83,Albania,0.008953
+84,Mongolia,0.008904
+85,Vietnam,0.008225
+86,Iran,0.008163
+87,South Africa,0.008149
+88,Cape Verde,0.008130
+89,Slovenia,0.007966
+90,Russia,0.007949
+91,Kosovo,0.007811
+91,Montenegro,0.007811
+93,Tajikistan,0.007690
+94,Slovak Republic,0.007674
+95,Kyrgyzstan,0.007471
+96,Croatia,0.007092
+97,Laos,0.006981
+98,Poland,0.006919
+99,Azerbaijan,0.006693
+100,Equatorial Guinea,0.006631
+101,Jamaica,0.006462
+102,Uzbekistan,0.006406
+103,Sri Lanka,0.006284
+104,United States,0.006217
+105,Israel,0.005867
+106,Dominican Republic,0.005854
+107,Bahrain,0.005780
+108,Korea South,0.005584
+109,Italy,0.005500
+110,Mauritius,0.005409
+111,Costa Rica,0.005329
+112,China,0.005262
+113,France,0.005199
+114,Uruguay,0.005077
+115,Greece,0.005073
+116,Panama,0.005020
+117,United Kingdom,0.004806
+118,Cyprus,0.004660
+119,Latvia,0.004644
+120,Portugal,0.004565
+121,Lithuania,0.004398
+122,Kazakhstan,0.004327
+123,Singapore,0.004270
+124,Spain,0.004161
+125,Turkmenistan,0.004132
+126,Czech Republic,0.004111
+127,Germany,0.004071
+128,Netherlands,0.003999
+129,Chile,0.003474
+130,Austria,0.003304
+131,Canada,0.003262
+132,Belgium,0.003222
+133,Finland,0.003130
+134,New Zealand,0.003118
+135,Estonia,0.002992
+136,Trinidad and Tobago,0.002980
+137,Sweden,0.002791
+138,Australia,0.002677
+139,Japan,0.002536
+140,Oman,0.002516
+141,Luxembourg,0.002310
+142,Switzerland,0.002285
+143,Kuwait,0.002239
+144,Denmark,0.002082
+145,Ireland,0.001839
+146,Saudi Arabia,0.001694
+147,Norway,0.001512
+148,Qatar,0.001499

@@ -1,0 +1,12 @@
+{
+  "experimento": "EXP-016",
+  "fecha": "2026-12-02",
+  "anio_objetivo": 2027,
+  "naturaleza": "juego estadistico: ranking de riesgo relativo, no prediccion",
+  "sha256_modelo_congelado": "606647317afa505ceefcb440bbdb97de8ae3382c0918f5c2fb82a5770d26ea5c",
+  "sha256_ranking_csv": "d57399d803ff22542b0633ea9b2033889fe365f5e449e91cc9bc31d1dde00f8c",
+  "filas_entrenamiento": 9074,
+  "desplazamiento_recalibracion": -0.2739480717993157,
+  "paises_rankeados": 148,
+  "p_media": 0.023948956416543644
+}

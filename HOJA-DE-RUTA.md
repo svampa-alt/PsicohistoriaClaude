@@ -146,3 +146,7 @@ Evidencia: [research/EXP-014-ranking-2026.md](research/EXP-014-ranking-2026.md).
 ### Actualización 2026-12-01 (EXP-015)
 
 Evidencia: [research/EXP-015-resultados.md](research/EXP-015-resultados.md). El modelo con explicativas de t−2 supera a B0 y a los golpes previos con el mismo horizonte, con IC que excluye 0 (L1 y L2 cumplidas). Según la regla preregistrada, el próximo paso es congelarlo (EXP-016) y publicar un ranking de riesgo para 2027 como juego estadístico.
+
+### Actualización 2026-12-02 (EXP-016)
+
+Evidencia: [research/EXP-016-ranking-2027.md](research/EXP-016-ranking-2027.md). Se congeló con hash el modelo de rezago 2 y se publicó el ranking de riesgo para 2027, según la regla preregistrada en EXP-015 y aprobada por el usuario. Hay dos pruebas prospectivas abiertas: 2026 (EXP-014) y 2027 (EXP-016).
