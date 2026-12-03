@@ -6,6 +6,7 @@ exploratorio). Son evaluaciones historicas, no pronosticos a futuro.
 Solo biblioteca estandar.
 """
 import argparse
+import csv
 import json
 import sys
 from collections import defaultdict
@@ -57,6 +58,25 @@ def build(rows, reps=m.BOOT_REPS):
             "countries": dict(sorted(countries.items()))}
 
 
+RANKINGS = (("2026", "EXP-014", "data/exp014_ranking_2026.csv", "research/EXP-014-ranking-2026.json"),
+            ("2027", "EXP-016", "data/exp016_ranking_2027.csv", "research/EXP-016-ranking-2027.json"))
+
+
+def load_rankings(root=ROOT, top=15):
+    """Rankings congelados (juego estadistico): se leen tal cual fueron publicados."""
+    out = []
+    for year, exp, path, meta in RANKINGS:
+        if not (root / path).exists():
+            continue
+        with open(root / path, encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        info = json.loads((root / meta).read_text(encoding="utf-8"))
+        out.append({"anio": year, "exp": exp, "fecha": info.get("fecha"), "n": len(rows),
+                    "hash": info.get("sha256_ranking_csv", "")[:16],
+                    "top": [{"puesto": int(r["puesto"]), "pais": r["pais"]} for r in rows[:top]]})
+    return out
+
+
 def render(template, demo):
     if PLACEHOLDER not in template:
         raise ValueError("La plantilla no contiene " + PLACEHOLDER)
@@ -72,6 +92,7 @@ def main():
     parser.add_argument("--page", type=Path, default=ROOT / "docs" / "index.html")
     args = parser.parse_args()
     demo = build(e11.read_panel(args.panel))
+    demo["rankings"] = load_rankings()
     args.json.write_text(json.dumps(demo, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     args.page.write_text(render(args.template.read_text(encoding="utf-8"), demo), encoding="utf-8")
     print(json.dumps(demo["modelos"], indent=1), demo["n_prueba"], demo["eventos_prueba"], len(demo["countries"]))

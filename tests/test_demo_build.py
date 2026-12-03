@@ -27,6 +27,12 @@ class Demo(unittest.TestCase):
         with self.assertRaises(ValueError):
             d.render("<html></html>", {})
 
+    def test_rankings_are_read_as_published(self):
+        rk = d.load_rankings(top=5)
+        for r in rk:
+            self.assertEqual([x["puesto"] for x in r["top"]], sorted(x["puesto"] for x in r["top"]))
+            self.assertEqual(len(r["top"]), 5)
+
     def test_template_has_placeholder(self):
         tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
         self.assertIn(d.PLACEHOLDER, tpl)

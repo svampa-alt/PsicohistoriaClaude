@@ -123,6 +123,9 @@ tr.exp td{color:var(--soft);font-style:italic}
 tr.best td:nth-child(2){color:var(--mt);font-weight:700}
 .log th,.log td{text-align:left;white-space:normal}
 .log td:first-child{white-space:nowrap}
+.ranks{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:700px){.ranks{grid-template-columns:1fr 1fr}}
+.ranks h3{font:400 22px/1.2 var(--serif);margin:0 0 2px}.ranks .meta{font:12px var(--mono);color:var(--soft);margin:0 0 8px}
+.ranks ol{margin:0;padding:0;list-style:none}.ranks li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}.ranks li span{font:13px var(--mono);color:var(--soft);min-width:2.2ch;text-align:right}
 .good{color:var(--mt)}.bad{color:var(--coup)}
 .note{font-size:14px;color:var(--soft);margin:12px 0 0;max-width:48rem}
 .note b{color:var(--ink)}
@@ -193,6 +196,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;font:600 12px var(--mono);le
   </div>
 </section>
 
+<section aria-labelledby="h-rank">
+  <h2 id="h-rank"><i>06</i>Rankings congelados</h2>
+  <p class="sub"><b>Juego estadístico, no predicción.</b> Con datos hasta 2025 y modelos congelados (código con hash, sin cambios posteriores), ordenamos los países según cuánto se parecen a los que tuvieron golpes en el pasado. Cuando se publiquen los datos de cada año, vamos a medir si los países con golpe estaban arriba. Capta sobre todo la «trampa del golpe»: una crisis nueva en un país estable no aparece.</p>
+  <div class="ranks" id="ranks"></div>
+</section>
+
 <section aria-labelledby="h-log">
   <h2 id="h-log"><i>05</i>Bitácora</h2>
   <p class="sub">Cada experimento se preregistró antes de mirar los resultados. Los negativos se publican igual.</p>
@@ -209,7 +218,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;font:600 12px var(--mono);le
       <tr><td><b>010</b></td><td>¿Población y urbanización?</td><td>No: empeoran el orden.</td></tr>
       <tr><td><b>011</b></td><td>¿Poder militar y movilización?</td><td>Sí: mejor orden (AUC +0,027).</td></tr>
       <tr><td><b>012</b></td><td>¿Caídas por protesta o rebelión?</td><td>Ordena (AUC 0,76); no vio la Primavera Árabe.</td></tr>
-      <tr><td><b>013</b></td><td>Modelo congelado para 2026</td><td>Pendiente de datos nuevos.</td></tr>
+      <tr><td><b>013</b></td><td>Modelo congelado</td><td>Fijado con hash.</td></tr>
+      <tr><td><b>014</b></td><td>Ranking 2026</td><td>Publicado; se evalúa con los datos de 2026.</td></tr>
+      <tr><td><b>015</b></td><td>¿Sirve mirar dos años atrás?</td><td>Sí: supera a los baselines (AUC 0,833).</td></tr>
+      <tr><td><b>016</b></td><td>Ranking 2027</td><td>Publicado; se evalúa con los datos de 2027.</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -365,6 +377,15 @@ const D = /*__DEMO_JSON__*/null;
     tr.appendChild(el("td", null, ci ? "[" + f(ci[0]) + "; " + f(ci[1]) + "]" + (sig ? (ci[1] < 0 ? " ✓" : " ✗") : "") : "—"));
     $("score").appendChild(tr);
   }
+
+  // 06 · rankings congelados
+  (D.rankings || []).forEach(r => {
+    const box = el("div"); box.appendChild(el("h3", null, "Riesgo relativo " + r.anio));
+    box.appendChild(el("p", "meta", r.exp + " · publicado " + r.fecha + " · " + r.n + " países · hash " + r.hash + "…"));
+    const ol = el("ol");
+    r.top.forEach(x => { const li = el("li"); li.append(el("span", null, String(x.puesto)), x.pais); ol.appendChild(li); });
+    box.appendChild(ol); $("ranks").appendChild(box);
+  });
 
   $("country").value = country; drawYear(); drawChart();
 })();
