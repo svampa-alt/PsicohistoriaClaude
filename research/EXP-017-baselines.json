@@ -1,0 +1,16 @@
+{
+  "2026": {
+    "archivo": "data/exp017_baselines_2026.csv",
+    "paises": 148,
+    "B0": 0.03738772860080078,
+    "MH": "golpes previos t-10..t-1",
+    "sha256": "dee2fc53abe867c0e75dabc4c40c59465c2056c490b221ec982e943cba5bbb38"
+  },
+  "2027": {
+    "archivo": "data/exp017_baselines_2027.csv",
+    "paises": 148,
+    "B0": 0.03738772860080078,
+    "MH": "MH2: golpes previos t-11..t-2",
+    "sha256": "bef310ff6a28432179c68952f53c60e72db648e340a57af8346b40404d01f9d4"
+  }
+}
