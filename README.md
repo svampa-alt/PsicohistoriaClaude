@@ -139,3 +139,4 @@ Los avances futuros deben conservar un historial auditable y evitar duplicar exp
 - EXP-016 (2026-12-02): [ranking de riesgo de golpe 2027](research/EXP-016-ranking-2027.md) con el modelo de rezago 2 congelado (hash publicado), **juego estadístico, no predicción**. Datos hasta 2025. Se evaluará cuando haya datos de 2027.
 - Demo (2026-12-03): se agregó la sección «Rankings congelados» con los 15 primeros de 2026 (EXP-014) y 2027 (EXP-016), leídos tal cual se publicaron, con fecha, hash y el aviso de juego estadístico.
 - EXP-017 (2026-12-04): [baselines congelados y evaluador](research/EXP-017-evaluacion-prospectiva.md) de los rankings 2026 y 2027 — las probabilidades de referencia (tasa histórica y golpes previos) quedan fijadas hoy con hash; evaluador implementado, **no ejecutado** hasta que haya datos.
+- Demo (2026-12-05): gráfico de la tasa anual de golpes 1960–2025 contra la probabilidad media predicha por B0, MH y el modelo actual desde 1990 (issue #2).

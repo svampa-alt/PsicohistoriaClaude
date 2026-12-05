@@ -53,9 +53,29 @@ def build(rows, reps=m.BOOT_REPS):
             history[r["entity"]].append(r["year"])
     for name, c in countries.items():
         c["coup_years_panel"] = history.get(name, [])
-    return {"actualizado": "EXP-003 a EXP-013", "aviso": "Evaluacion historica; no son pronosticos a futuro.",
+    annual = annual_series(rows, test, preds)
+    return {"actualizado": "EXP-003 a EXP-017", "anual": annual, "aviso": "Evaluacion historica; no son pronosticos a futuro.",
             "n_prueba": len(test), "eventos_prueba": sum(ys), "modelos": modelos,
             "countries": dict(sorted(countries.items()))}
+
+
+def annual_series(rows, test, preds):
+    """Tasa observada por anio (1960-2025) y probabilidad media predicha (1990-2025) por B0, MH y MXm_c."""
+    obs = defaultdict(lambda: [0, 0])
+    for r in rows:
+        obs[r["year"]][0] += r["outcome"]
+        obs[r["year"]][1] += 1
+    pred = defaultdict(lambda: defaultdict(list))
+    for i, r in enumerate(test):
+        for k in ("B0", "MH", "MXm_c"):
+            pred[r["year"]][k].append(preds[k][i])
+    out = []
+    for y in sorted(obs):
+        e = {"anio": y, "tasa": round(obs[y][0] / obs[y][1], 4), "n": obs[y][1]}
+        for k, v in pred.get(y, {}).items():
+            e[k] = round(sum(v) / len(v), 4)
+        out.append(e)
+    return out
 
 
 RANKINGS = (("2026", "EXP-014", "data/exp014_ranking_2026.csv", "research/EXP-014-ranking-2026.json"),

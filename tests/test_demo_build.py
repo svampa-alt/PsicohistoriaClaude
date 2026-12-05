@@ -33,6 +33,14 @@ class Demo(unittest.TestCase):
             self.assertEqual([x["puesto"] for x in r["top"]], sorted(x["puesto"] for x in r["top"]))
             self.assertEqual(len(r["top"]), 5)
 
+    def test_annual_series(self):
+        rows = [{"year": 2000, "outcome": 1}, {"year": 2000, "outcome": 0}, {"year": 2001, "outcome": 0}]
+        test = [{"year": 2001}]
+        preds = {"B0": [0.1], "MH": [0.2], "MXm_c": [0.05]}
+        a = d.annual_series(rows, test, preds)
+        self.assertEqual(a[0], {"anio": 2000, "tasa": 0.5, "n": 2})
+        self.assertEqual(a[1]["MXm_c"], 0.05)
+
     def test_template_has_placeholder(self):
         tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
         self.assertIn(d.PLACEHOLDER, tpl)

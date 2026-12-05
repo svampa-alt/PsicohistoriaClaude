@@ -126,6 +126,7 @@ tr.best td:nth-child(2){color:var(--mt);font-weight:700}
 .ranks{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:700px){.ranks{grid-template-columns:1fr 1fr}}
 .ranks h3{font:400 22px/1.2 var(--serif);margin:0 0 2px}.ranks .meta{font:12px var(--mono);color:var(--soft);margin:0 0 8px}
 .ranks ol{margin:0;padding:0;list-style:none}.ranks li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}.ranks li span{font:13px var(--mono);color:var(--soft);min-width:2.2ch;text-align:right}
+.bar{fill:var(--track)}.bar.hi{fill:var(--coup);opacity:.55}
 .good{color:var(--mt)}.bad{color:var(--coup)}
 .note{font-size:14px;color:var(--soft);margin:12px 0 0;max-width:48rem}
 .note b{color:var(--ink)}
@@ -196,14 +197,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;font:600 12px var(--mono);le
   </div>
 </section>
 
+<section aria-labelledby="h-rate">
+  <h2 id="h-rate"><i>06</i>La tasa que se mueve</h2>
+  <p class="sub">Proporción de países con al menos un intento de golpe por año (barras) y lo que predijo en promedio cada modelo desde 1990, entrenado solo con 1960–1989. Acá se ve el problema central del laboratorio: el modelo ordena bien, pero el nivel lo tiene que adivinar con la tendencia, y en 2021 llegó tarde.</p>
+  <div class="legend" style="margin-bottom:8px"><span class="mx">MXm_c · modelo actual</span><span class="mt">MH · golpes previos</span><span class="b0">B0 · tasa histórica</span></div>
+  <div class="chart"><svg id="rate" viewBox="0 0 640 260" role="img" aria-label="Tasa anual de golpes y probabilidad media predicha"></svg></div>
+</section>
+
 <section aria-labelledby="h-rank">
-  <h2 id="h-rank"><i>06</i>Rankings congelados</h2>
+  <h2 id="h-rank"><i>07</i>Rankings congelados</h2>
   <p class="sub"><b>Juego estadístico, no predicción.</b> Con datos hasta 2025 y modelos congelados (código con hash, sin cambios posteriores), ordenamos los países según cuánto se parecen a los que tuvieron golpes en el pasado. Cuando se publiquen los datos de cada año, vamos a medir si los países con golpe estaban arriba. Capta sobre todo la «trampa del golpe»: una crisis nueva en un país estable no aparece.</p>
   <div class="ranks" id="ranks"></div>
 </section>
 
 <section aria-labelledby="h-log">
-  <h2 id="h-log"><i>05</i>Bitácora</h2>
+  <h2 id="h-log"><i>08</i>Bitácora</h2>
   <p class="sub">Cada experimento se preregistró antes de mirar los resultados. Los negativos se publican igual.</p>
   <div class="tw"><table class="log">
     <thead><tr><th>Exp.</th><th>Pregunta</th><th>Resultado</th></tr></thead>
@@ -378,7 +386,27 @@ const D = /*__DEMO_JSON__*/null;
     $("score").appendChild(tr);
   }
 
-  // 06 · rankings congelados
+  // 06 · tasa anual
+  (function () {
+    const A = D.anual || [], svg = $("rate"); if (!A.length) return;
+    const W2 = 640, H2 = 260, l = 44, r = 10, t = 10, b = 26, y0 = A[0].anio, y1 = A[A.length - 1].anio;
+    const top = Math.ceil(Math.max(...A.map(a => Math.max(a.tasa, a.B0 || 0, a.MH || 0, a.MXm_c || 0))) * 20) / 20;
+    const X2 = y => l + (y - y0 + 0.5) / (y1 - y0 + 1) * (W2 - l - r), Y2 = p => t + (1 - p / top) * (H2 - t - b);
+    const bw = (W2 - l - r) / (y1 - y0 + 1) * 0.8;
+    for (let v = 0; v <= top + 1e-9; v += 0.05) {
+      svg.appendChild(sv("line", {class: "grid", x1: l, x2: W2 - r, y1: Y2(v), y2: Y2(v)}));
+      const tx = sv("text", {x: l - 6, y: Y2(v) + 4, "text-anchor": "end"}); tx.textContent = Math.round(v * 100) + " %"; svg.appendChild(tx);
+    }
+    for (let y = 1960; y <= y1; y += 10) { const tx = sv("text", {x: X2(y), y: H2 - 8, "text-anchor": "middle"}); tx.textContent = y; svg.appendChild(tx); }
+    A.forEach(a => { const rc = sv("rect", {class: "bar" + (a.anio >= 1990 ? " hi" : ""), x: X2(a.anio) - bw / 2, y: Y2(a.tasa), width: bw, height: Y2(0) - Y2(a.tasa)});
+      const ti = sv("title", {}); ti.textContent = a.anio + ": " + pct(a.tasa) + " de " + a.n + " países"; rc.appendChild(ti); svg.appendChild(rc); });
+    [["B0", "l-b0"], ["MH", "l-mt"], ["MXm_c", "l-mx"]].forEach(([k, cls]) => {
+      let d = ""; A.filter(a => a[k] != null).forEach((a, i) => { d += (i ? "L" : "M") + X2(a.anio).toFixed(1) + " " + Y2(a[k]).toFixed(1); });
+      svg.appendChild(sv("path", {class: cls, d}));
+    });
+  })();
+
+  // 07 · rankings congelados
   (D.rankings || []).forEach(r => {
     const box = el("div"); box.appendChild(el("h3", null, "Riesgo relativo " + r.anio));
     box.appendChild(el("p", "meta", r.exp + " · publicado " + r.fecha + " · " + r.n + " países · hash " + r.hash + "…"));
