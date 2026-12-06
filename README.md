@@ -140,3 +140,4 @@ Los avances futuros deben conservar un historial auditable y evitar duplicar exp
 - Demo (2026-12-03): se agregó la sección «Rankings congelados» con los 15 primeros de 2026 (EXP-014) y 2027 (EXP-016), leídos tal cual se publicaron, con fecha, hash y el aviso de juego estadístico.
 - EXP-017 (2026-12-04): [baselines congelados y evaluador](research/EXP-017-evaluacion-prospectiva.md) de los rankings 2026 y 2027 — las probabilidades de referencia (tasa histórica y golpes previos) quedan fijadas hoy con hash; evaluador implementado, **no ejecutado** hasta que haya datos.
 - Demo (2026-12-05): gráfico de la tasa anual de golpes 1960–2025 contra la probabilidad media predicha por B0, MH y el modelo actual desde 1990 (issue #2).
+- Demo (2026-12-06): selector de idioma español/inglés (issue #6); recuerda la elección y detecta el idioma del navegador. Los nombres de país siguen como en la fuente original (en inglés).

@@ -41,6 +41,12 @@ class Demo(unittest.TestCase):
         self.assertEqual(a[0], {"anio": 2000, "tasa": 0.5, "n": 2})
         self.assertEqual(a[1]["MXm_c"], 0.05)
 
+    def test_template_is_bilingual(self):
+        tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
+        self.assertIn('id="lang"', tpl)
+        self.assertGreater(tpl.count("data-en="), 40)
+        self.assertNotIn("const L = (es, en)", tpl)   # no pisar la constante L del grafico
+
     def test_template_has_placeholder(self):
         tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
         self.assertIn(d.PLACEHOLDER, tpl)
