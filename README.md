@@ -141,3 +141,4 @@ Los avances futuros deben conservar un historial auditable y evitar duplicar exp
 - EXP-017 (2026-12-04): [baselines congelados y evaluador](research/EXP-017-evaluacion-prospectiva.md) de los rankings 2026 y 2027 — las probabilidades de referencia (tasa histórica y golpes previos) quedan fijadas hoy con hash; evaluador implementado, **no ejecutado** hasta que haya datos.
 - Demo (2026-12-05): gráfico de la tasa anual de golpes 1960–2025 contra la probabilidad media predicha por B0, MH y el modelo actual desde 1990 (issue #2).
 - Demo (2026-12-06): selector de idioma español/inglés (issue #6); recuerda la elección y detecta el idioma del navegador. Los nombres de país siguen como en la fuente original (en inglés).
+- Demo (2026-12-07): en español los nombres de país se muestran traducidos (tabla CLDR a partir del código COW, con correcciones para Estados históricos; [data/nombres_paises_es.json](data/nombres_paises_es.json)). Cierra el issue #6.

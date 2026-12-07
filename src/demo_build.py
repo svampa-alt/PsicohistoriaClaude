@@ -97,6 +97,14 @@ def load_rankings(root=ROOT, top=15):
     return out
 
 
+def load_spanish_names(keys, path=ROOT / "data" / "nombres_paises_es.json"):
+    """Nombres en espanol para mostrar (los datos siguen usando el nombre de la fuente)."""
+    if not path.exists():
+        return {}
+    names = json.loads(path.read_text(encoding="utf-8"))
+    return {k: names[k] for k in sorted(keys) if k in names and names[k] != k}
+
+
 def render(template, demo):
     if PLACEHOLDER not in template:
         raise ValueError("La plantilla no contiene " + PLACEHOLDER)
@@ -113,6 +121,7 @@ def main():
     args = parser.parse_args()
     demo = build(e11.read_panel(args.panel))
     demo["rankings"] = load_rankings()
+    demo["nombres_es"] = load_spanish_names(set(demo["countries"]) | {x["pais"] for r in demo["rankings"] for x in r["top"]})
     args.json.write_text(json.dumps(demo, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     args.page.write_text(render(args.template.read_text(encoding="utf-8"), demo), encoding="utf-8")
     print(json.dumps(demo["modelos"], indent=1), demo["n_prueba"], demo["eventos_prueba"], len(demo["countries"]))

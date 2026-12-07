@@ -47,6 +47,13 @@ class Demo(unittest.TestCase):
         self.assertGreater(tpl.count("data-en="), 40)
         self.assertNotIn("const L = (es, en)", tpl)   # no pisar la constante L del grafico
 
+    def test_spanish_names(self):
+        names = d.load_spanish_names({"Argentina", "Algeria", "USSR", "Inexistente"})
+        self.assertEqual(names.get("Algeria"), "Argelia")
+        self.assertEqual(names.get("USSR"), "URSS")
+        self.assertNotIn("Argentina", names)      # igual en ambos idiomas: no se repite
+        self.assertNotIn("Inexistente", names)
+
     def test_template_has_placeholder(self):
         tpl = (Path(__file__).resolve().parents[1] / "docs" / "_plantilla_v2.html").read_text(encoding="utf-8")
         self.assertIn(d.PLACEHOLDER, tpl)

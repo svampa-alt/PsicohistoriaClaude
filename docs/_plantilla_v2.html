@@ -256,6 +256,7 @@ const D = /*__DEMO_JSON__*/null;
   const $ = id => document.getElementById(id);
   let LANG = "es"; try { LANG = localStorage.getItem("radiante-lang") || (navigator.language || "").slice(0, 2) === "en" && "en" || "es"; } catch (e) {}
   const LG = (es, en) => LANG === "en" ? en : es;
+  const NM = n => LANG === "en" ? n : ((D && D.nombres_es && D.nombres_es[n]) || n);
   const LOC = () => LANG === "en" ? "en-US" : "es-AR";
   if (LANG === "en") { document.documentElement.lang = "en"; document.querySelectorAll("[data-en]").forEach(n => { n.innerHTML = n.getAttribute("data-en"); }); }
   document.getElementById("lang").textContent = LANG === "en" ? "ES" : "EN";
@@ -302,7 +303,7 @@ const D = /*__DEMO_JSON__*/null;
     const ol = $("top"); ol.textContent = "";
     top.forEach((x, i) => {
       const li = el("li", x.coup ? "hit" : null);
-      const b = el("button", null, x.n); b.type = "button"; b.addEventListener("click", () => pick(x.n, true));
+      const b = el("button", null, NM(x.n)); b.type = "button"; b.addEventListener("click", () => pick(x.n, true));
       const name = el("div"); name.appendChild(b); if (x.coup) name.appendChild(el("span", "tag", LG("golpe", "coup")));
       const bar = el("div", "bar"), s = el("s"); s.style.width = (x.p / max * 100).toFixed(1) + "%"; bar.appendChild(s);
       li.append(el("span", "n", String(i + 1)), name, el("span", "p", pct(x.p)), bar);
@@ -321,7 +322,7 @@ const D = /*__DEMO_JSON__*/null;
     if (out.length) {
       box.appendChild(el("h3", null, LG("Golpes fuera del top 10", "Coups outside the top 10")));
       const ul = el("ul");
-      out.forEach(x => { const li = el("li"); const b = el("button", null, x.n); b.type = "button"; b.style.cssText = "all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:var(--coup);text-underline-offset:3px";
+      out.forEach(x => { const li = el("li"); const b = el("button", null, NM(x.n)); b.type = "button"; b.style.cssText = "all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:var(--coup);text-underline-offset:3px";
         b.addEventListener("click", () => pick(x.n, true));
         li.append(b, " ", el("span", null, LG("puesto ", "rank ") + x.rank + LG(" de ", " of ") + r.length + " · " + pct(x.p))); ul.appendChild(li); });
       box.appendChild(ul);
@@ -361,7 +362,7 @@ const D = /*__DEMO_JSON__*/null;
   function drawRead() {
     const c = C[country], i = c.years.indexOf(year), read = $("read"); read.textContent = "";
     cursor.setAttribute("x1", X(year)); cursor.setAttribute("x2", X(year));
-    read.appendChild(el("b", null, country + " · " + year));
+    read.appendChild(el("b", null, NM(country) + " · " + year));
     if (i < 0) { read.append(LG(" — sin datos suficientes ese año (faltan datos de ", " — not enough data that year (missing data for ") + (year - 1) + ")."); return; }
     read.append(LG(" — modelo ", " — model ") + pct(c.MX[i]) + LG(" · golpes previos ", " · past coups ") + pct(c.MT[i]) + " · B0 " + pct(c.B0[i]) + " · T " + num(c.T[i], 2) + " · ");
     read.appendChild(c.coup[i] ? el("span", "c", LG("hubo intento de golpe", "coup attempt")) : document.createTextNode(LG("sin golpe", "no coup")));
@@ -371,7 +372,7 @@ const D = /*__DEMO_JSON__*/null;
     if (scroll) $("h-country").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
   }
   function setYear(y) { year = Math.max(Y0, Math.min(Y1, y)); $("year").value = year; drawYear(); drawRead(); }
-  names.forEach(n => { const o = el("option", null, n); o.value = n; $("country").appendChild(o); });
+  [...names].sort((a, b) => NM(a).localeCompare(NM(b), LOC())).forEach(n => { const o = el("option", null, NM(n)); o.value = n; $("country").appendChild(o); });
   $("country").addEventListener("change", e => pick(e.target.value));
   $("year").addEventListener("input", e => setYear(+e.target.value));
   const scrub = e => { const b = $("chart").getBoundingClientRect(); setYear(Math.round(Y0 + ((e.clientX - b.left) / b.width * W - L) / (W - L - R) * (Y1 - Y0))); };
@@ -419,7 +420,7 @@ const D = /*__DEMO_JSON__*/null;
     const box = el("div"); box.appendChild(el("h3", null, LG("Riesgo relativo ", "Relative risk ") + r.anio));
     box.appendChild(el("p", "meta", r.exp + LG(" · publicado ", " · published ") + r.fecha + " · " + r.n + LG(" países · hash ", " countries · hash ") + r.hash + "…"));
     const ol = el("ol");
-    r.top.forEach(x => { const li = el("li"); li.append(el("span", null, String(x.puesto)), x.pais); ol.appendChild(li); });
+    r.top.forEach(x => { const li = el("li"); li.append(el("span", null, String(x.puesto)), NM(x.pais)); ol.appendChild(li); });
     box.appendChild(ol); $("ranks").appendChild(box);
   });
 
