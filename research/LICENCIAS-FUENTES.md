@@ -8,6 +8,7 @@ Verificación del 2026-11-28. **Verificada** = se leyó el texto de la licencia 
 | Polity5 / Polity IV (Center for Systemic Peace) | Universo de Estados; polity2 y polcomp en EXP-003 y EXP-005 | Copyright CSP: «Reproduction or redistribution of these resources, or substantial portions thereof, is prohibited without prior, written permission» (systemicpeace.org/inscrdata.html) | **Verificada** | **No**, sin permiso escrito del CSP |
 | V-Dem v16 (paquete `vdemdata`) | Polarización, poliarquía, poder militar, movilización (EXP-006 en adelante) | El paquete declara GPL-3; la licencia propia de los datos está en v-dem.net, que está bloqueado | No verificada | No verificado |
 | Powell & Thyne, golpes | Variable de resultado | No se encontró texto de licencia; la redistribución en `data/fuentes/` la aprobó el usuario el 2026-11-15 | No verificada | Aprobado por el usuario |
+| UCDP (Uppsala Conflict Data Program), v26.1 | Conflictos armados (incorporado el 2026-12-12) | **CC BY 4.0**, declarada en ucdp.uu.se/downloads | **Verificada** | Sí, citando las publicaciones de cada dataset |
 | Archigos (vía AuthoritarianismBook) | Caídas de gobernantes (EXP-012) | Sitio de los autores bloqueado | No verificada | No verificado |
 | Banco Mundial (API WDI) | PIB 2023–2024, población, urbanización | Sitios de términos bloqueados | No verificada | No verificado |
 | AuthoritarianismBook (X. Márquez) | Intermediario de EXP-003 y EXP-012 | GPL-3 (DESCRIPTION del paquete) | Verificada (paquete) | El paquete sí; los datos de terceros que contiene dependen de cada fuente |
@@ -31,3 +32,4 @@ Según el texto del CSP, publicar esas columnas para todos los países-año podr
 ## Seguimiento
 
 - **2026-11-29:** el usuario eligió la opción 2 y envió el pedido de permiso escrito a contact@systemicpeace.org, la dirección de la página de contacto del CSP. Mientras la respuesta esté pendiente, los archivos quedan como están y no se agregan valores nuevos de Polity a archivos públicos. La corrida diaria revisa si llegó respuesta y la informa; no actúa sola.
+- **2026-12-12:** procedencia de Powell & Thyne V2026.08.29 confirmada en el sitio de los autores (mismo hash). Sigue sin texto de licencia explícito.

@@ -154,3 +154,7 @@ Evidencia: [research/EXP-016-ranking-2027.md](research/EXP-016-ranking-2027.md).
 ### Actualización 2026-12-04 (EXP-017)
 
 Evidencia: [research/EXP-017-evaluacion-prospectiva.md](research/EXP-017-evaluacion-prospectiva.md). Baselines de 2026 y 2027 congelados con hash y evaluador listo (implementado, no ejecutado). Bloqueos sin cambio: `ucdp.uu.se` y `correlatesofwar.org` siguen inaccesibles desde la sesión.
+
+### Actualización 2026-12-12 (datos)
+
+Evidencia: [research/FUENTE-UCDP.md](research/FUENTE-UCDP.md). Base nueva: UCDP (conflictos armados), con licencia CC BY 4.0 verificada en origen. Bases distintas acumuladas: 9 (mediano plazo: 10–15). Procedencia de Powell & Thyne confirmada en origen. Implementado, no ejecutado: todavía no entra en ningún modelo.

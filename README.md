@@ -142,3 +142,4 @@ Los avances futuros deben conservar un historial auditable y evitar duplicar exp
 - Demo (2026-12-05): gráfico de la tasa anual de golpes 1960–2025 contra la probabilidad media predicha por B0, MH y el modelo actual desde 1990 (issue #2).
 - Demo (2026-12-06): selector de idioma español/inglés (issue #6); recuerda la elección y detecta el idioma del navegador. Los nombres de país siguen como en la fuente original (en inglés).
 - Demo (2026-12-07): en español los nombres de país se muestran traducidos (tabla CLDR a partir del código COW, con correcciones para Estados históricos; [data/nombres_paises_es.json](data/nombres_paises_es.json)). Cierra el issue #6.
+- Datos (2026-12-12): [UCDP v26.1](research/FUENTE-UCDP.md) (conflictos armados 1946–2025, CC BY 4.0) descargado y verificado con hash; Powell & Thyne V2026.08.29 confirmado idéntico a la versión oficial vigente.
