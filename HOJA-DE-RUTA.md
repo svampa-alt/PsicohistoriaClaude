@@ -158,3 +158,7 @@ Evidencia: [research/EXP-017-evaluacion-prospectiva.md](research/EXP-017-evaluac
 ### Actualización 2026-12-12 (datos)
 
 Evidencia: [research/FUENTE-UCDP.md](research/FUENTE-UCDP.md). Base nueva: UCDP (conflictos armados), con licencia CC BY 4.0 verificada en origen. Bases distintas acumuladas: 9 (mediano plazo: 10–15). Procedencia de Powell & Thyne confirmada en origen. Implementado, no ejecutado: todavía no entra en ningún modelo.
+
+### Actualización 2026-12-14 (EXP-018)
+
+Evidencia: [research/EXP-018-resultados.md](research/EXP-018-resultados.md). Primera prueba con UCDP: el conflicto armado no agrega poder predictivo a MXm_c (K1 y K2 no cumplidas). Hipótesis descartada y registrada. Variables explicativas acumuladas: 16, contando conflicto y guerra.
