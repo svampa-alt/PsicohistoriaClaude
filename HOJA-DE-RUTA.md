@@ -162,3 +162,7 @@ Evidencia: [research/FUENTE-UCDP.md](research/FUENTE-UCDP.md). Base nueva: UCDP 
 ### Actualización 2026-12-14 (EXP-018)
 
 Evidencia: [research/EXP-018-resultados.md](research/EXP-018-resultados.md). Primera prueba con UCDP: el conflicto armado no agrega poder predictivo a MXm_c (K1 y K2 no cumplidas). Hipótesis descartada y registrada. Variables explicativas acumuladas: 16, contando conflicto y guerra.
+
+### Actualización 2026-12-16 (EXP-019)
+
+Evidencia: [research/EXP-019-resultados.md](research/EXP-019-resultados.md). Nueva familia de eventos (inicio de conflicto interno, 192 episodios en el panel): O1, O2 y O3 no cumplidas. Hipótesis de transferencia descartada y registrada. Episodios individuales acumulados: 242 (50 anteriores más 192 inicios de conflicto).
