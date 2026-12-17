@@ -9,6 +9,7 @@ Verificación del 2026-11-28. **Verificada** = se leyó el texto de la licencia 
 | V-Dem v16 (paquete `vdemdata`) | Polarización, poliarquía, poder militar, movilización (EXP-006 en adelante) | El paquete declara GPL-3; la licencia propia de los datos está en v-dem.net, que está bloqueado | No verificada | No verificado |
 | Powell & Thyne, golpes | Variable de resultado | No se encontró texto de licencia; la redistribución en `data/fuentes/` la aprobó el usuario el 2026-11-15 | No verificada | Aprobado por el usuario |
 | UCDP (Uppsala Conflict Data Program), v26.1 | Conflictos armados (incorporado el 2026-12-12) | **CC BY 4.0**, declarada en ucdp.uu.se/downloads | **Verificada** | Sí, citando las publicaciones de cada dataset |
+| COW National Material Capabilities v7 | Gasto y personal militar (incorporado el 2026-12-17) | Uso no comercial; redistribución solo con permiso escrito del director de COW (correlatesofwar.org/data-sets) | **Verificada** | **No**: los valores no se publican país por país |
 | Archigos (vía AuthoritarianismBook) | Caídas de gobernantes (EXP-012) | Sitio de los autores bloqueado | No verificada | No verificado |
 | Banco Mundial (API WDI) | PIB 2023–2024, población, urbanización | Sitios de términos bloqueados | No verificada | No verificado |
 | AuthoritarianismBook (X. Márquez) | Intermediario de EXP-003 y EXP-012 | GPL-3 (DESCRIPTION del paquete) | Verificada (paquete) | El paquete sí; los datos de terceros que contiene dependen de cada fuente |

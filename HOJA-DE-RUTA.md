@@ -166,3 +166,7 @@ Evidencia: [research/EXP-018-resultados.md](research/EXP-018-resultados.md). Pri
 ### Actualización 2026-12-16 (EXP-019)
 
 Evidencia: [research/EXP-019-resultados.md](research/EXP-019-resultados.md). Nueva familia de eventos (inicio de conflicto interno, 192 episodios en el panel): O1, O2 y O3 no cumplidas. Hipótesis de transferencia descartada y registrada. Episodios individuales acumulados: 242 (50 anteriores más 192 inicios de conflicto).
+
+### Actualización 2026-12-17 (datos)
+
+Evidencia: [research/FUENTE-COW-NMC.md](research/FUENTE-COW-NMC.md). Base nueva: COW National Material Capabilities v7, con condiciones de uso verificadas en origen (no comercial, sin redistribución). Bases distintas acumuladas: 10, lo que **alcanza la meta mínima de mediano plazo de 10–15 conjuntos de datos**. Implementado, no ejecutado: todavía no entra en ningún modelo. Powell & Thyne no publicó versión nueva.
