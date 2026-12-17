@@ -1,6 +1,6 @@
 # COW — National Material Capabilities v7 (paso de datos)
 
-Fecha: 2026-12-12 a 2026-12-17 · Estado: **descargado y verificado; todavía no se usa en ningún modelo**.
+Fecha: 2026-12-17 · Estado: **descargado y verificado; todavía no se usa en ningún modelo**.
 
 | Archivo | Versión | Cobertura | SHA-256 |
 |---|---|---|---|
