@@ -173,4 +173,4 @@ Evidencia: [research/FUENTE-COW-NMC.md](research/FUENTE-COW-NMC.md). Base nueva:
 
 ### Actualización 2026-12-19 (EXP-020)
 
-Evidencia: [research/EXP-020-resultados.md](research/EXP-020-resultados.md). Primera prueba con COW NMC: el gasto y el personal militar por habitante no agregan poder predictivo a MXm_c (N1 y N2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 18, contando gasto y personal militar.
+Evidencia: [research/EXP-020-resultados.md](research/EXP-020-resultados.md). Primera prueba con COW NMC: el gasto y el personal militar por habitante no agregan poder predictivo a MXm_c (N1 y N2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 19 (las 17 del reporte anterior más gasto y personal militar).
