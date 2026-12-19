@@ -170,3 +170,7 @@ Evidencia: [research/EXP-019-resultados.md](research/EXP-019-resultados.md). Nue
 ### Actualización 2026-12-17 (datos)
 
 Evidencia: [research/FUENTE-COW-NMC.md](research/FUENTE-COW-NMC.md). Base nueva: COW National Material Capabilities v7, con condiciones de uso verificadas en origen (no comercial, sin redistribución). Bases distintas acumuladas: 10, lo que **alcanza la meta mínima de mediano plazo de 10–15 conjuntos de datos**. Implementado, no ejecutado: todavía no entra en ningún modelo. Powell & Thyne no publicó versión nueva.
+
+### Actualización 2026-12-19 (EXP-020)
+
+Evidencia: [research/EXP-020-resultados.md](research/EXP-020-resultados.md). Primera prueba con COW NMC: el gasto y el personal militar por habitante no agregan poder predictivo a MXm_c (N1 y N2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 18, contando gasto y personal militar.
