@@ -174,3 +174,7 @@ Evidencia: [research/FUENTE-COW-NMC.md](research/FUENTE-COW-NMC.md). Base nueva:
 ### Actualización 2026-12-19 (EXP-020)
 
 Evidencia: [research/EXP-020-resultados.md](research/EXP-020-resultados.md). Primera prueba con COW NMC: el gasto y el personal militar por habitante no agregan poder predictivo a MXm_c (N1 y N2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 19 (las 17 del reporte anterior más gasto y personal militar).
+
+### Actualización 2026-12-20 (EXP-021)
+
+Evidencia: [research/EXP-021-calibracion.md](research/EXP-021-calibracion.md). Diagnóstico descriptivo de calibración del modelo congelado (issue #4): tabla con Brier, AUC, calibración por quintiles y razón observados/esperados con IC por bloques anuales. Bien calibrado en el agregado de 1990–2025 (O/E 0,84) y en el quintil de mayor riesgo; subestima en 2020–2025 (O/E 1,23, no concluyente). Sin modelos nuevos ni pronósticos.
