@@ -178,3 +178,7 @@ Evidencia: [research/EXP-020-resultados.md](research/EXP-020-resultados.md). Pri
 ### Actualización 2026-12-20 (EXP-021)
 
 Evidencia: [research/EXP-021-calibracion.md](research/EXP-021-calibracion.md). Diagnóstico descriptivo de calibración del modelo congelado (issue #4): tabla con Brier, AUC, calibración por quintiles y razón observados/esperados con IC por bloques anuales. Bien calibrado en el agregado de 1990–2025 (O/E 0,84) y en el quintil de mayor riesgo; subestima en 2020–2025 (O/E 1,23, no concluyente). Sin modelos nuevos ni pronósticos.
+
+### Actualización 2026-12-27 (EXP-022)
+
+Evidencia: [research/EXP-022-resultados.md](research/EXP-022-resultados.md). La inflación del Banco Mundial no agrega poder predictivo a MXm_c (I1 e I2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 21, contando inflación y falta de dato. Rutina pasada a semanal (domingos) por decisión del usuario del 2026-12-22.
