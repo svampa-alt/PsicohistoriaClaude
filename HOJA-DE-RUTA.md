@@ -182,3 +182,7 @@ Evidencia: [research/EXP-021-calibracion.md](research/EXP-021-calibracion.md). D
 ### Actualización 2026-12-27 (EXP-022)
 
 Evidencia: [research/EXP-022-resultados.md](research/EXP-022-resultados.md). La inflación del Banco Mundial no agrega poder predictivo a MXm_c (I1 e I2 no cumplidas). Hipótesis descartada y registrada; solo se publicaron agregados. Variables explicativas acumuladas: 21, contando inflación y falta de dato. Rutina pasada a semanal (domingos) por decisión del usuario del 2026-12-22.
+
+### Actualización 2026-12-31 (EXP-023)
+
+Evidencia: [research/EXP-023-resultados.md](research/EXP-023-resultados.md). Issue #4: el nivel se recalibra con memoria ponderada (k = 10, vida media de 2 años), preregistrado en `647bd1e`. A1 no se cumple: en 2020–2025 la brecha media anual de nivel no baja contra el modelo congelado (0,83 contra 0,78 puntos). El modelo reacciona antes a la ola de 2021, pero se pasa en 2022. A2 (no inferioridad en 1990–2025) y A3 (gana a B0 y a MH) sí se cumplen. No hay variables nuevas, y el modelo congelado y sus rankings no cambian.
